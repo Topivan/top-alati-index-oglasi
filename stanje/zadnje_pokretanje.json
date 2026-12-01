@@ -1,0 +1,16 @@
+{
+  "vrijeme_utc": "2026-12-01T13:14:45+00:00",
+  "izvor": "https://top-alati.hr/njuskalo/njuskalo.xml",
+  "artikala_u_izvoru": 6980,
+  "artikala_u_index_xml": 6979,
+  "prosli_put": null,
+  "iskljuceno": [
+    "24114"
+  ],
+  "bez_obaveznog_polja": [],
+  "duplikati": [],
+  "neprepoznate_kategorije": {},
+  "opisi_ocisceni": 931,
+  "slike_preskocene": 199,
+  "bez_slike": 0
+}
