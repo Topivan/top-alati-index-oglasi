@@ -1,0 +1,772 @@
+index_id;naziv
+1000;Auto-moto > Osobni automobili
+1100;Auto-moto > Motocikli i skuteri
+1201;Auto-moto > Gospodarska vozila > Teretna vozila
+1202;Auto-moto > Gospodarska vozila > Tegljači
+1203;Auto-moto > Gospodarska vozila > Kiperi
+1204;Auto-moto > Gospodarska vozila > Mikseri i beton pumpe
+1205;Auto-moto > Gospodarska vozila > Cisterne
+1206;Auto-moto > Gospodarska vozila > Vučna služba
+1207;Auto-moto > Gospodarska vozila > Hladnjače
+1208;Auto-moto > Gospodarska vozila > Kamioni
+1209;Auto-moto > Gospodarska vozila > Mali kamioni
+1210;Auto-moto > Gospodarska vozila > Ostala teretna vozila
+1211;Auto-moto > Gospodarska vozila > Kombi i dostavna vozila
+1212;Auto-moto > Gospodarska vozila > Putnička kombi vozila
+1213;Auto-moto > Gospodarska vozila > Ostala gospodarska vozila
+1300;Auto-moto > Prikolice
+1400;Auto-moto > Bus
+1501;Auto-moto > Oldtimeri > Oldtimer automobili
+1502;Auto-moto > Oldtimeri > Oldtimer motocikli
+1503;Auto-moto > Oldtimeri > Ostala oldtimer vozila
+1504;Auto-moto > Oldtimeri > Dijelovi i oprema za oldtimere
+1600;Auto-moto > Kamperi
+1701;Auto-moto > Dijelovi i dodaci > Rezervni auto dijelovi
+1702;Auto-moto > Dijelovi i dodaci > Motor i pogonski dijelovi
+1703;Auto-moto > Dijelovi i dodaci > Karoserija i auto limarija
+1704;Auto-moto > Dijelovi i dodaci > Auto stakla
+1705;Auto-moto > Dijelovi i dodaci > Podvozje i ovjes
+1706;Auto-moto > Dijelovi i dodaci > Ispušni sustav
+1707;Auto-moto > Dijelovi i dodaci > Upravljački mehanizam
+1708;Auto-moto > Dijelovi i dodaci > Kočnice i kočioni sustav
+1709;Auto-moto > Dijelovi i dodaci > Ventilacija i klima
+1710;Auto-moto > Dijelovi i dodaci > Auto elektronika i autoelektrika
+1711;Auto-moto > Dijelovi i dodaci > Farovi, svjetla i žarulje
+1712;Auto-moto > Dijelovi i dodaci > Unutrašnjost kabine
+1713;Auto-moto > Dijelovi i dodaci > Ostali rezervni auto dijelovi
+1714;Auto-moto > Dijelovi i dodaci > Gume i Felge
+1715;Auto-moto > Dijelovi i dodaci > Auto oprema
+1716;Auto-moto > Dijelovi i dodaci > Rezervni dijelovi za motore
+1717;Auto-moto > Dijelovi i dodaci > Oprema za motore
+1718;Auto-moto > Dijelovi i dodaci > Dijelovi za gospodarska vozila
+1800;Nekretnine > Prodaja stanova
+1900;Nekretnine > Najam stanova
+2000;Nekretnine > Prodaja kuća
+2100;Nekretnine > Najam kuća
+2200;Nekretnine > Prodaja zemljišta
+2300;Nekretnine > Najam zemljišta
+2400;Nekretnine > Prodaja poslovnih prostora
+2500;Nekretnine > Najam poslovnih prostora
+2600;Nekretnine > Prodaja nekretnina za odmor
+2700;Nekretnine > Prodaja garaža
+2800;Nekretnine > Najam garaža
+2900;Nekretnine > Novogradnja
+3000;Nekretnine > Najam soba
+3100;Nekretnine > Ostalo vezano uz nekretnine
+3200;Nekretnine > Domski i studentski smještaj
+3300;Nekretnine > Prodaja parkirnih mjesta
+3400;Nekretnine > Najam parkirnih mjesta
+3500;Nekretnine > Umirovljenički smještaj
+3600;Turizam > Apartmani, sobe i kuće
+3700;Poslovi > Arhitektura, graditeljstvo i geodezija
+3800;Poslovi > Administracija
+3900;Poslovi > Bankarstvo
+4000;Poslovi > Dizajn i umjetnost
+4100;Poslovi > Elektrotehnika
+4200;Poslovi > Farmacija
+4300;Poslovi > Ekonomija, financije i računovodstvo
+4400;Poslovi > Instalacije, održavanje i popravak
+4500;Poslovi > IT
+4600;Poslovi > Ljepota
+4700;Poslovi > Management
+4800;Poslovi > Marketing i mediji
+4900;Poslovi > Obrazovanje i znanost
+5000;Poslovi > Poljoprivreda, šumarstvo i ribarstvo
+5100;Poslovi > Prodaja
+5200;Poslovi > Proizvodnja i zanatske usluge
+5300;Poslovi > Promet
+5400;Poslovi > Skladištenje
+5500;Poslovi > Skrb i njega
+5600;Poslovi > Turizam i ugostiteljstvo
+5700;Poslovi > Zdravstvo
+5800;Poslovi > Trgovina
+5900;Poslovi > Ostali poslovi
+6001;Strojevi i alati > Poljoprivredni strojevi > Traktori
+6002;Strojevi i alati > Poljoprivredni strojevi > Rezervni dijelovi za traktore
+6003;Strojevi i alati > Poljoprivredni strojevi > Oprema za gnojidbu, zaštitu i navodnjavanje
+6004;Strojevi i alati > Poljoprivredni strojevi > Oprema za sjetvu, žetvu i berbu
+6005;Strojevi i alati > Poljoprivredni strojevi > Oprema za obradu tla
+6006;Strojevi i alati > Poljoprivredni strojevi > Oprema za transport i pretovar tereta
+6007;Strojevi i alati > Poljoprivredni strojevi > Kombajni
+6008;Strojevi i alati > Poljoprivredni strojevi > Alati i oprema za gospodarstvo
+6009;Strojevi i alati > Poljoprivredni strojevi > Oprema za stočarstvo
+6010;Strojevi i alati > Poljoprivredni strojevi > Ostalo vezano uz poljoprivredne strojeve i alate
+6101;Strojevi i alati > Građevinski strojevi i alati > Bageri, rovokopači i slično
+6102;Strojevi i alati > Građevinski strojevi i alati > Kranovi i dizalice
+6103;Strojevi i alati > Građevinski strojevi i alati > Radni priključci i oprema
+6104;Strojevi i alati > Građevinski strojevi i alati > Rezervni dijelovi
+6105;Strojevi i alati > Građevinski strojevi i alati > Ručni alati i strojevi
+6106;Strojevi i alati > Građevinski strojevi i alati > Ostalo vezano za građevinske alate i strojeve
+6107;Strojevi i alati > Građevinski strojevi i alati > Utovarivači
+6401;Strojevi i alati > Obradni strojevi i alati > Strojevi i alati za obradu metala
+6402;Strojevi i alati > Obradni strojevi i alati > Strojevi i alati za obradu drva
+6403;Strojevi i alati > Obradni strojevi i alati > Strojevi i alati za obradu plastike
+6404;Strojevi i alati > Obradni strojevi i alati > Strojevi i alati za tekstilnu industriju
+6405;Strojevi i alati > Obradni strojevi i alati > Strojevi za čišćenje i pranje
+6406;Strojevi i alati > Obradni strojevi i alati > Elektromotori i agregati
+6407;Strojevi i alati > Obradni strojevi i alati > Strojevi i alati za tisak i sitotisak
+6408;Strojevi i alati > Obradni strojevi i alati > Pumpe i kompresori
+6409;Strojevi i alati > Obradni strojevi i alati > Ostalo vezano uz obradne strojeve i alate
+6500;Strojevi i alati > Strojevi i oprema za šumarstvo
+6600;Strojevi i alati > Mjerni instrumenti
+6700;Strojevi i alati > Električni uređaji i alati
+6800;Strojevi i alati > Ručni alati
+6901;Strojevi i alati > Ugostiteljska i trgovačka oprema > Šank
+6902;Strojevi i alati > Ugostiteljska i trgovačka oprema > Kuhinja
+6903;Strojevi i alati > Ugostiteljska i trgovačka oprema > Vanjsko ugostiteljstvo
+6904;Strojevi i alati > Ugostiteljska i trgovačka oprema > Ostalo vezano uz ugostitejske alate i opremu
+7000;Strojevi i alati > Elektronski uređaji i aparati
+7100;Strojevi i alati > Strojevi i alati za obradu kamena
+7200;Strojevi i alati > Strojevi za industrijsko čišćenje
+7300;Strojevi i alati > Ostali strojevi i alati
+7400;Sve za dom > Dekoracije za dom
+7501;Sve za dom > Građenje i opremanje > Građevinski materijal
+7502;Sve za dom > Građenje i opremanje > Građevinska stolarija
+7503;Sve za dom > Građenje i opremanje > Podne obloge
+7504;Sve za dom > Građenje i opremanje > Ostalo vezano uz građenje i opremanje
+7601;Sve za dom > Grijanje i hlađenje > Klima uređaji
+7602;Sve za dom > Grijanje i hlađenje > Kamini
+7603;Sve za dom > Grijanje i hlađenje > Peći
+7604;Sve za dom > Grijanje i hlađenje > Bojleri
+7605;Sve za dom > Grijanje i hlađenje > Radijatori i toplinske pumpe
+7606;Sve za dom > Grijanje i hlađenje > Ostalo vezano uz grijanje i hlađenje
+7700;Sve za dom > Kućanski tekstil
+7801;Sve za dom > Kućanski aparati > Bijela tehnika
+7802;Sve za dom > Kućanski aparati > Hladnjaci, škrinje i zamrzivači
+7803;Sve za dom > Kućanski aparati > Perilice i sušilice rublja
+7804;Sve za dom > Kućanski aparati > Ploče za kuhanje, pećnice i štednjaci
+7805;Sve za dom > Kućanski aparati > Perilice posuđa
+7806;Sve za dom > Kućanski aparati > Mikrovalne pećnice i nape
+7807;Sve za dom > Kućanski aparati > Ostalo vezano uz bijelu tehniku
+7808;Sve za dom > Kućanski aparati > Mali kuhinjski aparati
+7809;Sve za dom > Kućanski aparati > Kuhala, filteri i aparati za kavu
+7810;Sve za dom > Kućanski aparati > Mikseri, sokovnici, sjeckalice i slično
+7811;Sve za dom > Kućanski aparati > Tosteri, friteze, pekači kruha i slično
+7812;Sve za dom > Kućanski aparati > Ostalo vezano uz male kuhinjske aparete
+7813;Sve za dom > Kućanski aparati > Mali kućanski aparati
+7814;Sve za dom > Kućanski aparati > Glačala i oprema
+7815;Sve za dom > Kućanski aparati > Usisivači, parni čistači i pribor
+7816;Sve za dom > Kućanski aparati > Depilatori, epilatori i slično
+7817;Sve za dom > Kućanski aparati > Fenovi i pregle za kosu
+7818;Sve za dom > Kućanski aparati > Aparati za masažu
+7819;Sve za dom > Kućanski aparati > Ostalo vezano uz male kućanske aparate
+7820;Sve za dom > Kućanski aparati > Ostali kućanski aparati
+7901;Sve za dom > Posuđe i pribor za kuhanje > Jedaći pribor
+7902;Sve za dom > Posuđe i pribor za kuhanje > Kuhinjski pribor
+7903;Sve za dom > Posuđe i pribor za kuhanje > Tanjuri i setovi
+7904;Sve za dom > Posuđe i pribor za kuhanje > Zdjele i slično
+7905;Sve za dom > Posuđe i pribor za kuhanje > Lonci, tave i slično
+7906;Sve za dom > Posuđe i pribor za kuhanje > Čaše i šalice
+7907;Sve za dom > Posuđe i pribor za kuhanje > Ostalo posuđe ili slično
+8001;Sve za dom > Rasvjeta > Stropna rasvjeta
+8002;Sve za dom > Rasvjeta > Zidne svjetiljke
+8003;Sve za dom > Rasvjeta > Stolne svjetiljke
+8004;Sve za dom > Rasvjeta > Samostojeća rasvjeta
+8005;Sve za dom > Rasvjeta > Vanjska rasvjeta
+8006;Sve za dom > Rasvjeta > Ostalo vezano uz rasvjetu
+8101;Sve za dom > Namještaj > Kuhinjski namještaj
+8102;Sve za dom > Namještaj > Stolovi i stolci
+8103;Sve za dom > Namještaj > Dnevni boravci
+8104;Sve za dom > Namještaj > Sjedeće garniture
+8105;Sve za dom > Namještaj > Stilski namještaj
+8106;Sve za dom > Namještaj > Dječje sobe
+8107;Sve za dom > Namještaj > Spavaće sobe
+8108;Sve za dom > Namještaj > Kreveti, ležajevi i madraci
+8109;Sve za dom > Namještaj > Uredski namještaj i radne sobe
+8110;Sve za dom > Namještaj > Kupaonski namještaj
+8111;Sve za dom > Namještaj > Predsoblja
+8112;Sve za dom > Namještaj > Vrtni i balkonski namještaj
+8113;Sve za dom > Namještaj > Masažne fotelje i stolci
+8114;Sve za dom > Namještaj > Ostali namještaj
+8201;Sve za dom > Sigurnost doma > Protuprovalna vrata i prozori
+8202;Sve za dom > Sigurnost doma > Alarm i video nadzor
+8203;Sve za dom > Sigurnost doma > Detektori plina i protupožarna vrata
+8204;Sve za dom > Sigurnost doma > Ostalo povezano sa sigurnošću doma
+8301;Sve za dom > Sve za vrt i balkon > Sjeme, sadnice i sadni materijal
+8302;Sve za dom > Sve za vrt i balkon > Vrtni strojevi i alati
+8303;Sve za dom > Sve za vrt i balkon > Betonska galanterija
+8304;Sve za dom > Sve za vrt i balkon > Metalna galanterija
+8305;Sve za dom > Sve za vrt i balkon > Bazeni i oprema za bazene
+8306;Sve za dom > Sve za vrt i balkon > Ostalo vezano uz vrt i balkon
+8400;Sve za dom > Tepisi i sagovi
+8500;Sve za dom > Ostalo vezano uz dom
+8601;Životinje > Domaće životinje > Divljač
+8602;Životinje > Domaće životinje > Govedarstvo
+8603;Životinje > Domaće životinje > Konjogojstvo
+8604;Životinje > Domaće životinje > Kozarstvo
+8605;Životinje > Domaće životinje > Kunićarstvo
+8606;Životinje > Domaće životinje > Magarci, mazge i mule
+8607;Životinje > Domaće životinje > Ovčarstvo
+8608;Životinje > Domaće životinje > Pčelarstvo
+8609;Životinje > Domaće životinje > Svinjogojstvo
+8610;Životinje > Domaće životinje > Ostale životinje
+8701;Životinje > Ljubimci na prodaju > Psi
+8702;Životinje > Ljubimci na prodaju > Mačke
+8703;Životinje > Ljubimci na prodaju > Ptice i papige
+8704;Životinje > Ljubimci na prodaju > Glodavci i slično
+8705;Životinje > Ljubimci na prodaju > Ribice i akvaristika
+8706;Životinje > Ljubimci na prodaju > Teraristika
+8707;Životinje > Ljubimci na prodaju > Tvorovi i kune
+8708;Životinje > Ljubimci na prodaju > Ostali kućni ljubimci
+8801;Životinje > Nestali, izgubljeni i nađeni > Nestali, izgubljeni i ukradeni ljubimci
+8802;Životinje > Nestali, izgubljeni i nađeni > Nađeni ljubimci
+8901;Životinje > Oprema i dodaci > Oprema za pse
+8902;Životinje > Oprema i dodaci > Oprema za akvarije i terarije
+8903;Životinje > Oprema i dodaci > Oprema za ostale kućne ljubimce
+8904;Životinje > Oprema i dodaci > Oprema za domaće životinje
+8905;Životinje > Oprema i dodaci > Oprema za ostale životinje
+8906;Životinje > Oprema i dodaci > Oprema za mačke
+9000;Životinje > Prehrana
+9101;Životinje > Udomljavanje i poklanjanje > Psi na poklon
+9102;Životinje > Udomljavanje i poklanjanje > Mačke na poklon
+9103;Životinje > Udomljavanje i poklanjanje > Ostali kućni ljubimci na poklon
+9104;Životinje > Udomljavanje i poklanjanje > Ostale životinje na poklon
+9200;Životinje > Veterinari, šetači i vezane usluge
+9300;Životinje > Životinje za parenje
+9400;Životinje > Ostalo vezano uz životinje
+9501;Nautika > Brodski motori > Vanbrodski motori
+9502;Nautika > Brodski motori > Unutarnji brodski motori
+9601;Nautika > Charter > Motorni brodovi
+9602;Nautika > Charter > Jedrilice
+9603;Nautika > Charter > Gumenjaci
+9604;Nautika > Charter > Jet-ski
+9701;Nautika > Plovila > Jedrilice
+9702;Nautika > Plovila > Motorni brodovi
+9703;Nautika > Plovila > Gumenjaci
+9704;Nautika > Plovila > Mala plovila
+9705;Nautika > Plovila > Jet-ski
+9706;Nautika > Plovila > Ostala plovila
+9800;Nautika > Brodski rezervni dijelovi
+9901;Nautika > Nautička oprema > Brodska elektrika
+9902;Nautika > Nautička oprema > Brodska elektronika
+9903;Nautika > Nautička oprema > Inox oprema za plovila
+9904;Nautika > Nautička oprema > Brodska navigacija i sigurnost
+9905;Nautika > Nautička oprema > Nautička odjeća
+9906;Nautika > Nautička oprema > Sidrenje i privez
+9907;Nautika > Nautička oprema > Ostala nautička oprema
+10000;Nautika > Prikolica za plovila
+10100;Nautika > Ostalo vezano uz nautiku
+10201;Odjeća i obuća > Nakit > Narukvice
+10202;Odjeća i obuća > Nakit > Prstenje
+10203;Odjeća i obuća > Nakit > Ogrlice, lančići i privjesci
+10204;Odjeća i obuća > Nakit > Naušnice
+10205;Odjeća i obuća > Nakit > Ukrasi za kosu
+10206;Odjeća i obuća > Nakit > Materijal za izradu nakita
+10207;Odjeća i obuća > Nakit > Ostali nakit
+10301;Odjeća i obuća > Naočale > Sunčane naočale
+10302;Odjeća i obuća > Naočale > Dioptrijsjke naočale i okviri
+10303;Odjeća i obuća > Naočale > Leće i oprema
+10304;Odjeća i obuća > Naočale > Ostalo vezano uz naočale i leće
+10401;Odjeća i obuća > Obuća > Ženska obuća
+10402;Odjeća i obuća > Obuća > Muška obuća
+10403;Odjeća i obuća > Obuća > Ostalo vezano uz obuću
+10501;Odjeća i obuća > Odjeća > Muška odjeća
+10502;Odjeća i obuća > Odjeća > Kaputi
+10503;Odjeća i obuća > Odjeća > Jakne
+10504;Odjeća i obuća > Odjeća > Veste i kardigani
+10505;Odjeća i obuća > Odjeća > Majice dugih rukava
+10506;Odjeća i obuća > Odjeća > Majice kratkih rukava
+10507;Odjeća i obuća > Odjeća > Polo majice
+10508;Odjeća i obuća > Odjeća > Hlače
+10509;Odjeća i obuća > Odjeća > Traperice
+10510;Odjeća i obuća > Odjeća > Donje rublje
+10511;Odjeća i obuća > Odjeća > Košulje
+10512;Odjeća i obuća > Odjeća > Ženska odjeća
+10513;Odjeća i obuća > Odjeća > Haljine
+10514;Odjeća i obuća > Odjeća > Kaputi
+10515;Odjeća i obuća > Odjeća > Jakne
+10516;Odjeća i obuća > Odjeća > Kombinezoni
+10517;Odjeća i obuća > Odjeća > Veste i kardigani
+10518;Odjeća i obuća > Odjeća > Majice
+10519;Odjeća i obuća > Odjeća > Hlače
+10520;Odjeća i obuća > Odjeća > Tajice
+10521;Odjeća i obuća > Odjeća > Traperice
+10522;Odjeća i obuća > Odjeća > Suknje
+10523;Odjeća i obuća > Odjeća > Donje rublje
+10524;Odjeća i obuća > Odjeća > Odjeća za spavanje
+10525;Odjeća i obuća > Odjeća > Košulje i bluze
+10526;Odjeća i obuća > Odjeća > Odijela i kompletići
+10527;Odjeća i obuća > Odjeća > Svečana odjeća
+10528;Odjeća i obuća > Odjeća > Ostala odjeća
+10601;Odjeća i obuća > Satovi > Muški satovi
+10602;Odjeća i obuća > Satovi > Ženski satovi
+10603;Odjeća i obuća > Satovi > Dječji satovi
+10604;Odjeća i obuća > Satovi > Ostalo vezano uz satove
+10701;Odjeća i obuća > Torbe i novčanici > Ženske torbice
+10702;Odjeća i obuća > Torbe i novčanici > Ženski novčanici
+10703;Odjeća i obuća > Torbe i novčanici > Sportske torbe
+10704;Odjeća i obuća > Torbe i novčanici > Putne torbe i koferi
+10705;Odjeća i obuća > Torbe i novčanici > Školske torbe
+10706;Odjeća i obuća > Torbe i novčanici > Muški novčanici
+10707;Odjeća i obuća > Torbe i novčanici > Ostalo vezano uz torbe
+10708;Odjeća i obuća > Torbe i novčanici > Torbe za laptope i slično
+10800;Odjeća i obuća > Ostalo vezano uz odjeću i stil
+10900;Odjeća i obuća > Modni dodaci
+11000;Odjeća i obuća > Sve za šivanje
+11100;Informatika > Domaći software
+11200;Informatika > Apple MAC
+11300;Informatika > Igre i igraće konzole
+11400;Informatika > Memorije i čitači
+11500;Informatika > Mrežna oprema
+11601;Informatika > PC računala i komponente > Kompletni PC
+11602;Informatika > PC računala i komponente > Procesori i hladnjaci
+11603;Informatika > PC računala i komponente > Memorije
+11604;Informatika > PC računala i komponente > Kućišta i napajanja
+11605;Informatika > PC računala i komponente > Matične ploče
+11606;Informatika > PC računala i komponente > Zvučne kartice
+11607;Informatika > PC računala i komponente > Hard diskovi
+11608;Informatika > PC računala i komponente > SSD diskovi
+11609;Informatika > PC računala i komponente > Grafičke kartice
+11610;Informatika > PC računala i komponente > Ostale komponente
+11611;Informatika > PC računala i komponente > CD/DVD čitači i pržilice
+11700;Informatika > Printeri, skeneri i fotokopirni aparati
+11800;Informatika > Prijenosna računala - laptopi
+11900;Informatika > Softver i profesionalni programi
+12000;Informatika > USB prijenosna memorija i uređaji
+12100;Informatika > Wi-Fi wireless oprema
+12200;Informatika > Ostala informatička oprema
+12300;Informatika > Miševi, tipkovnice i slično
+12400;Informatika > Monitori
+12500;Informatika > Tablet računala
+12600;Informatika > Web stranice
+12701;Stvari > Glazbeni instrumenti i oprema > Gitare i trzalački instrumenti
+12702;Stvari > Glazbeni instrumenti i oprema > Akustične gitare
+12703;Stvari > Glazbeni instrumenti i oprema > Električne gitare
+12704;Stvari > Glazbeni instrumenti i oprema > Bas gitare
+12705;Stvari > Glazbeni instrumenti i oprema > Pojačala za gitaru i bas
+12706;Stvari > Glazbeni instrumenti i oprema > Pedale, efekti, procesori i kontroleri
+12707;Stvari > Glazbeni instrumenti i oprema > Ostalo vezano uz trzalačke instrumente
+12708;Stvari > Glazbeni instrumenti i oprema > Ostali trzalački instrumenti
+12709;Stvari > Glazbeni instrumenti i oprema > Gudački instrumenti
+12710;Stvari > Glazbeni instrumenti i oprema > Puhački instrumenti
+12711;Stvari > Glazbeni instrumenti i oprema > Bubnjevi i ostale udaraljke
+12712;Stvari > Glazbeni instrumenti i oprema > Bubnjevi, električni bubnjevi i ostalo
+12713;Stvari > Glazbeni instrumenti i oprema > Činele i ostale udaraljke
+12714;Stvari > Glazbeni instrumenti i oprema > Elementi i oprema za udaraljke
+12715;Stvari > Glazbeni instrumenti i oprema > Ostali instrumenti
+12716;Stvari > Glazbeni instrumenti i oprema > Razglasi i oprema za studio
+12717;Stvari > Glazbeni instrumenti i oprema > Razglasna i studio oprema
+12718;Stvari > Glazbeni instrumenti i oprema > Zvučnici i slično
+12719;Stvari > Glazbeni instrumenti i oprema > Mikrofoni
+12720;Stvari > Glazbeni instrumenti i oprema > Miksete
+12721;Stvari > Glazbeni instrumenti i oprema > Razglasi
+12722;Stvari > Glazbeni instrumenti i oprema > Ostalo vezano uz studio opremu
+12723;Stvari > Glazbeni instrumenti i oprema > Ostalo vezano uz instrumente
+12724;Stvari > Glazbeni instrumenti i oprema > Klavijature
+12725;Stvari > Glazbeni instrumenti i oprema > Klaviri i pijanina
+12726;Stvari > Glazbeni instrumenti i oprema > Synthesizeri i električni klaviri
+12727;Stvari > Glazbeni instrumenti i oprema > Oprema za klavijature
+12728;Stvari > Glazbeni instrumenti i oprema > Ostalo vezano uz klavire i slično
+12801;Stvari > Izgubljeno i nađeno > Dokumenti, ključevi i mobiteli
+12802;Stvari > Izgubljeno i nađeno > Ostalo izgubljeno i nađeno
+12901;Stvari > Literatura > Stručna literatura
+12902;Stvari > Literatura > Informatika
+12903;Stvari > Literatura > Društvene znanosti
+12904;Stvari > Literatura > Hobiji
+12905;Stvari > Literatura > Vodiči
+12906;Stvari > Literatura > Ostala stručna literatura
+12907;Stvari > Literatura > Stare i vrijedne knjige
+12908;Stvari > Literatura > Beletristika
+12909;Stvari > Literatura > Teen romani
+12910;Stvari > Literatura > Fantastika i znanstvena fantastika
+12911;Stvari > Literatura > Horor i thriller
+12912;Stvari > Literatura > Ljubavni roman
+12913;Stvari > Literatura > Pustolovina
+12914;Stvari > Literatura > Ostala beletristika
+12915;Stvari > Literatura > Časopisi i magazini
+12916;Stvari > Literatura > Dječje knjige
+12917;Stvari > Literatura > Književnost
+12918;Stvari > Literatura > Religija i mitologija
+12919;Stvari > Literatura > Udžbenici
+12920;Stvari > Literatura > Udžbenici za prva 4 razreda osnovne škole
+12921;Stvari > Literatura > Udžbenici od petog do osmog razreda osnovne škole
+12922;Stvari > Literatura > Udžbenici za gimnazije
+12923;Stvari > Literatura > Udžbenici za strukovne škole
+12924;Stvari > Literatura > Ostali udžbenici
+12925;Stvari > Literatura > Udžbenici za tečajeve
+12926;Stvari > Literatura > Literatura za fakultete i više škole
+12927;Stvari > Literatura > Ekonomija, pravo i ostale društvene znanosti
+12928;Stvari > Literatura > Humanističke znanosti
+12929;Stvari > Literatura > Prirodne znanosti
+12930;Stvari > Literatura > Tehničke znanosti
+12931;Stvari > Literatura > Umjetnost
+12932;Stvari > Literatura > Ostala literatura za fakultete i slično
+12933;Stvari > Literatura > Literatura za mame i tate
+12934;Stvari > Literatura > Strana literatura
+12935;Stvari > Literatura > Ostalo vezano uz literaturu
+12936;Stvari > Literatura > Enciklopedije i leksikoni
+12937;Stvari > Literatura > Broj svezaka
+13001;Stvari > Ljepota > Parfemi
+13002;Stvari > Ljepota > Muški parfemi
+13003;Stvari > Ljepota > Ženski parfemi
+13004;Stvari > Ljepota > Unisex
+13005;Stvari > Ljepota > Kozmetika
+13006;Stvari > Ljepota > Njega kose
+13007;Stvari > Ljepota > Njega tijela
+13008;Stvari > Ljepota > Njega lica
+13009;Stvari > Ljepota > Ostalo vezano uz ljepotu
+13100;Stvari > Materijal i oprema za umjetnost
+13200;Stvari > Medicinska oprema i pomagala
+13300;Stvari > Oprema za frizerski salon
+13401;Stvari > Staro i vrijedno > Antikviteti
+13402;Stvari > Staro i vrijedno > Starine
+13403;Stvari > Staro i vrijedno > Antikvarna literatura
+13404;Stvari > Staro i vrijedno > Replike
+13405;Stvari > Staro i vrijedno > Militarija
+13406;Stvari > Staro i vrijedno > Umjetničke slike
+13407;Stvari > Staro i vrijedno > Razglednice i fotografije
+13408;Stvari > Staro i vrijedno > Gobleni i tapiserije
+13409;Stvari > Staro i vrijedno > Ostale stare i vrijedne stvari
+13410;Stvari > Staro i vrijedno > Numizmatika
+13411;Stvari > Staro i vrijedno > Filatelija
+13500;Stvari > Uredska oprema
+13600;Stvari > Zabavni aparati
+13701;Stvari > Zabava > Ulaznice za sve
+13702;Stvari > Zabava > Koncerti, kina, kazališta
+13703;Stvari > Zabava > Utakmice
+13704;Stvari > Zabava > Ostale ulaznice
+13705;Stvari > Zabava > Društvene igre
+13706;Stvari > Zabava > Igrice za PC i igraće konzole
+13707;Stvari > Zabava > PC igrice
+13708;Stvari > Zabava > Xbox igrice i oprema
+13709;Stvari > Zabava > Playstation igrice i oprema
+13710;Stvari > Zabava > Nintendo igrice i oprema
+13711;Stvari > Zabava > Ostale igrice i oprema
+13712;Stvari > Zabava > Ostalo vezano za zabavu
+13713;Stvari > Zabava > Glazba i filmovi
+13714;Stvari > Zabava > DVD i Blu-Ray
+13715;Stvari > Zabava > Glazbeni CD-i
+13716;Stvari > Zabava > Gramofonske ploče i audio kazete
+13717;Stvari > Zabava > VHS kazete
+13718;Stvari > Zabava > Ostali mediji za filmove i glazbu
+13800;Stvari > Zdravlje
+13900;Stvari > Ostale stvari
+14000;Stvari > Zaštita na radu
+14100;Sport i oprema > Airsoft i paintball oprema
+14201;Sport i oprema > Bicikli i biciklistička oprema > BMX bicikli i dijelovi
+14202;Sport i oprema > Bicikli i biciklistička oprema > Trkaći bicikli i dijelovi
+14203;Sport i oprema > Bicikli i biciklistička oprema > MTB bicikli i dijelovi
+14204;Sport i oprema > Bicikli i biciklistička oprema > Gradski bicikli i dijelovi
+14205;Sport i oprema > Bicikli i biciklistička oprema > Dječji bicikli i dijelovi
+14206;Sport i oprema > Bicikli i biciklistička oprema > Oprema za bicikliste
+14207;Sport i oprema > Bicikli i biciklistička oprema > Ostali bicikli i dijelovi
+14208;Sport i oprema > Bicikli i biciklistička oprema > Ostalo vezano uz biciklizam
+14300;Sport i oprema > Dodaci prehrani i oprema za vježbanje
+14400;Sport i oprema > Oprema za alpinizam i planinarenje
+14500;Sport i oprema > Oprema za borilačke sportove
+14600;Sport i oprema > Oprema za kampiranje
+14700;Sport i oprema > Oprema za sport i fitness
+14801;Sport i oprema > Oružje i oprema za lov > Zračne puške i pištolji
+14802;Sport i oprema > Oružje i oprema za lov > Plinske puške i pištolji
+14803;Sport i oprema > Oružje i oprema za lov > Vatreno oružje
+14804;Sport i oprema > Oružje i oprema za lov > Pištolji i revolveri
+14805;Sport i oprema > Oružje i oprema za lov > Puške i karabini
+14806;Sport i oprema > Oružje i oprema za lov > Streljivo i spremnici
+14807;Sport i oprema > Oružje i oprema za lov > Noževi i ostala sječiva
+14808;Sport i oprema > Oružje i oprema za lov > Futrole
+14809;Sport i oprema > Oružje i oprema za lov > Futrole za pištolje
+14810;Sport i oprema > Oružje i oprema za lov > Futrole za puške
+14811;Sport i oprema > Oružje i oprema za lov > Futrole za noževe
+14812;Sport i oprema > Oružje i oprema za lov > Ostale futrole
+14813;Sport i oprema > Oružje i oprema za lov > Koferi i ormari za pohranu oružja
+14814;Sport i oprema > Oružje i oprema za lov > Samoobrana
+14815;Sport i oprema > Oružje i oprema za lov > Praćke
+14816;Sport i oprema > Oružje i oprema za lov > Baterijske svjetiljke
+14817;Sport i oprema > Oružje i oprema za lov > Dalekozori, dvogledi i optika
+14818;Sport i oprema > Oružje i oprema za lov > Lovačka odjeća i obuća
+14819;Sport i oprema > Oružje i oprema za lov > Trofeji
+14820;Sport i oprema > Oružje i oprema za lov > Streličarska oprema
+14821;Sport i oprema > Oružje i oprema za lov > Zamke, mamci i kavezi
+14822;Sport i oprema > Oružje i oprema za lov > Ostalo vezano uz lov i ribolov
+14900;Sport i oprema > Ostalo vezano uz sport i slobodno vrijeme
+15000;Sport i oprema > Role i oprema za rolanje
+15100;Sport i oprema > Oprema za tenis
+15200;Sport i oprema > Oprema za vodene sportove
+15300;Sport i oprema > Oprema za zimske sportove
+15400;Sport i oprema > Nogomet i nogometna oprema
+15500;Sport i oprema > Ribolovni pribor i oprema
+15600;Sport i oprema > Sportski dresovi i slično
+15701;Usluge > Dizajn, fotografiranje i intelektualne usluge > Grafički i web dizajn
+15702;Usluge > Dizajn, fotografiranje i intelektualne usluge > Profesionalno fotografiranje
+15703;Usluge > Dizajn, fotografiranje i intelektualne usluge > Dizajn namještaja i interijera
+15704;Usluge > Dizajn, fotografiranje i intelektualne usluge > Knjigovodstvene usluge
+15705;Usluge > Dizajn, fotografiranje i intelektualne usluge > Prijevodi, prijepisi i slično
+15706;Usluge > Dizajn, fotografiranje i intelektualne usluge > Ostale intelektualne usluge
+15801;Usluge > Ljepota i zdravlje > Masaže i SPA tretmani
+15802;Usluge > Ljepota i zdravlje > Usluge uljepšavanja
+15803;Usluge > Ljepota i zdravlje > Treninzi i tečajevi
+15804;Usluge > Ljepota i zdravlje > Stomatološke usluge
+15805;Usluge > Ljepota i zdravlje > Teretane i slično
+15806;Usluge > Ljepota i zdravlje > Ostale usluge vezane uz ljepotu i zdravlje
+15901;Usluge > Obrtništvo i gradnja > Legalizacija i ostale arhitektonske usluge
+15902;Usluge > Obrtništvo i gradnja > Iskopi i građenje
+15903;Usluge > Obrtništvo i gradnja > Strujarski poslovi
+15904;Usluge > Obrtništvo i gradnja > Vodoinstalaterski poslovi
+15905;Usluge > Obrtništvo i gradnja > Soboslikarski i ličilački poslovi
+15906;Usluge > Obrtništvo i gradnja > Keramičarski poslovi
+15907;Usluge > Obrtništvo i gradnja > Fasaderski poslovi
+15908;Usluge > Obrtništvo i gradnja > Parketarski poslovi
+15909;Usluge > Obrtništvo i gradnja > Ostali poslovi vezani uz obrtništvo i gradnju
+16001;Usluge > Poduke i instrukcije > Jezici
+16002;Usluge > Poduke i instrukcije > Engleski
+16003;Usluge > Poduke i instrukcije > Njemački
+16004;Usluge > Poduke i instrukcije > Talijanski
+16005;Usluge > Poduke i instrukcije > Španjolski
+16006;Usluge > Poduke i instrukcije > Francuski
+16007;Usluge > Poduke i instrukcije > Ostali jezici
+16008;Usluge > Poduke i instrukcije > Instrumenti i pjevanje
+16009;Usluge > Poduke i instrukcije > Gitara
+16010;Usluge > Poduke i instrukcije > Klavir
+16011;Usluge > Poduke i instrukcije > Pjevanje
+16012;Usluge > Poduke i instrukcije > Violine, violončela i slično
+16013;Usluge > Poduke i instrukcije > Harmonika, bajs i drugi narodni instrumenti
+16014;Usluge > Poduke i instrukcije > Bubnjevi i udaraljke
+16015;Usluge > Poduke i instrukcije > Glazbeni, solfeggio i slično
+16016;Usluge > Poduke i instrukcije > Ostale tehnike i glazbala
+16017;Usluge > Poduke i instrukcije > Predmeti za osnovnu i srednju školu
+16018;Usluge > Poduke i instrukcije > Matematika
+16019;Usluge > Poduke i instrukcije > Fizika, kemija i biologija
+16020;Usluge > Poduke i instrukcije > Knjigovodstvo
+16021;Usluge > Poduke i instrukcije > Ostali predmeti
+16022;Usluge > Poduke i instrukcije > Matematika i fizika
+16023;Usluge > Poduke i instrukcije > Predmeti za više škole i fakultete
+16024;Usluge > Poduke i instrukcije > Matematika i statistika
+16025;Usluge > Poduke i instrukcije > Fizika i kemija
+16026;Usluge > Poduke i instrukcije > Računovodstvo i financije
+16027;Usluge > Poduke i instrukcije > Svi ostali predmeti
+16028;Usluge > Poduke i instrukcije > Pripreme za maturu i prijemne ispite
+16029;Usluge > Poduke i instrukcije > Pripreme za certifikate i stručne ispite
+16030;Usluge > Poduke i instrukcije > Međunarodni certifikati
+16031;Usluge > Poduke i instrukcije > Stručni ispit
+16032;Usluge > Poduke i instrukcije > Ostalo vezano uz pripreme za stručne ispite
+16033;Usluge > Poduke i instrukcije > Ostalo vezano uz poduke i instrukcije
+16034;Usluge > Poduke i instrukcije > Obrazovanje odraslih
+16101;Usluge > Proslave i organizacija događaja > Glazba uživo, DJ-i i ostale predstave
+16102;Usluge > Proslave i organizacija događaja > Najam šatora i opreme za proslave
+16103;Usluge > Proslave i organizacija događaja > Tisak i graviranje
+16104;Usluge > Proslave i organizacija događaja > Najam odjeće i kostima
+16105;Usluge > Proslave i organizacija događaja > Cvjećarske i dekoraterske usluge
+16106;Usluge > Proslave i organizacija događaja > Ostale usluge vezane za događaje
+16201;Usluge > Serviserske usluge > Informatički servis
+16202;Usluge > Serviserske usluge > Servis računala
+16203;Usluge > Serviserske usluge > Servis mobitela
+16204;Usluge > Serviserske usluge > Ostalo vezano uz informatički servis
+16205;Usluge > Serviserske usluge > Elektronički servis
+16206;Usluge > Serviserske usluge > Servis kućanskih aparata
+16207;Usluge > Serviserske usluge > Ostalo vezano uz servis elektronike
+16208;Usluge > Serviserske usluge > Auto-moto servis
+16209;Usluge > Serviserske usluge > Servis plovila
+16210;Usluge > Serviserske usluge > Servis bicikala
+16211;Usluge > Serviserske usluge > Ostali servisi
+16301;Usluge > Sve za vjenčanja i slično > Pozivnice i zahvalnice
+16302;Usluge > Sve za vjenčanja i slično > Odjeća za vjenčanja
+16303;Usluge > Sve za vjenčanja i slično > Reveri
+16304;Usluge > Sve za vjenčanja i slično > Ostalo vezano za vjenčanja
+16401;Usluge > Usluge vezane uz kuću i dom > Čišćenje i pranje, pomoć u kući
+16402;Usluge > Usluge vezane uz kuću i dom > Održavanje vrta i okućnice
+16403;Usluge > Usluge vezane uz kuću i dom > Transporti, selidbe i montaže
+16404;Usluge > Usluge vezane uz kuću i dom > Održavanje, popravci i restauracija
+16405;Usluge > Usluge vezane uz kuću i dom > Čuvanje djece
+16406;Usluge > Usluge vezane uz kuću i dom > Ostale usluge vezane uz dom
+16500;Usluge > Ostale usluge
+16600;Usluge > Iznajmljivanje vozila
+16700;Usluge > Prevoditeljske usluge
+16800;Mobiteli > Alcatel
+16900;Mobiteli > Blackberry
+17000;Mobiteli > Fiksni telefoni
+17101;Mobiteli > HTC > HTC Desire
+17102;Mobiteli > HTC > HTC Desire 820
+17103;Mobiteli > HTC > HTC Desire 620
+17104;Mobiteli > HTC > HTC One
+17105;Mobiteli > HTC > HTC One M8
+17106;Mobiteli > HTC > HTC One X
+17107;Mobiteli > HTC > HTC One mini
+17108;Mobiteli > HTC > HTC Wildfire
+17109;Mobiteli > HTC > Ostali HTC mobiteli
+17110;Mobiteli > HTC > HTC Neispravni i dijelovi
+17111;Mobiteli > HTC > HTC oprema
+17201;Mobiteli > Huawei > P serija
+17202;Mobiteli > Huawei > Y serija
+17203;Mobiteli > Huawei > G serija
+17204;Mobiteli > Huawei > Honor
+17205;Mobiteli > Huawei > Mate
+17206;Mobiteli > Huawei > Nova
+17207;Mobiteli > Huawei > Ostali Huawei mobiteli
+17301;Mobiteli > Xiaomi > Mi
+17302;Mobiteli > Xiaomi > Pocophone
+17303;Mobiteli > Xiaomi > Redmi
+17304;Mobiteli > Xiaomi > Ostali Xiaomi mobiteli
+17401;Mobiteli > Apple iPhone > iPhone 16
+17402;Mobiteli > Apple iPhone > iPhone 15
+17403;Mobiteli > Apple iPhone > iPhone 14
+17404;Mobiteli > Apple iPhone > iPhone 13
+17405;Mobiteli > Apple iPhone > iPhone 12
+17406;Mobiteli > Apple iPhone > iPhone 11
+17407;Mobiteli > Apple iPhone > iPhone X
+17408;Mobiteli > Apple iPhone > iPhone XR
+17409;Mobiteli > Apple iPhone > iPhone XS
+17410;Mobiteli > Apple iPhone > iPhone SE
+17411;Mobiteli > Apple iPhone > iPhone 8
+17412;Mobiteli > Apple iPhone > iPhone 7
+17413;Mobiteli > Apple iPhone > iPhone 7 Plus
+17414;Mobiteli > Apple iPhone > Ostali iPhone mobiteli
+17500;Mobiteli > Lenovo mobiteli
+17601;Mobiteli > LG mobiteli > LG Cookie
+17602;Mobiteli > LG mobiteli > LG G2
+17603;Mobiteli > LG mobiteli > LG G3
+17604;Mobiteli > LG mobiteli > LG G4
+17605;Mobiteli > LG mobiteli > LG G5
+17606;Mobiteli > LG mobiteli > LG G6
+17607;Mobiteli > LG mobiteli > LG G7
+17608;Mobiteli > LG mobiteli > LG V10
+17609;Mobiteli > LG mobiteli > LG Optimus L3
+17610;Mobiteli > LG mobiteli > LG Optimus L4
+17611;Mobiteli > LG mobiteli > LG Optimus L5
+17612;Mobiteli > LG mobiteli > LG Optimus L7
+17613;Mobiteli > LG mobiteli > Ostali LG mobiteli
+17701;Mobiteli > Microsoft mobiteli > Microsoft Lumia
+17800;Mobiteli > Motorola
+17901;Mobiteli > Nokia mobiteli > Nokia Lumia
+17902;Mobiteli > Nokia mobiteli > Nokia Lumia 630
+17903;Mobiteli > Nokia mobiteli > Nokia Lumia 930
+17904;Mobiteli > Nokia mobiteli > Nokia 5230
+17905;Mobiteli > Nokia mobiteli > Nokia 5800
+17906;Mobiteli > Nokia mobiteli > Nokia E72
+17907;Mobiteli > Nokia mobiteli > Nokia N95
+17908;Mobiteli > Nokia mobiteli > Nokia N97
+17909;Mobiteli > Nokia mobiteli > Nokia X6
+17910;Mobiteli > Nokia mobiteli > Nokia N8
+17911;Mobiteli > Nokia mobiteli > Ostali Nokia mobiteli
+18000;Mobiteli > Prestigio
+18101;Mobiteli > Samsung mobiteli > Galaxy S25
+18102;Mobiteli > Samsung mobiteli > Galaxy S24
+18103;Mobiteli > Samsung mobiteli > Galaxy S23
+18104;Mobiteli > Samsung mobiteli > Galaxy S22
+18105;Mobiteli > Samsung mobiteli > Galaxy S21
+18106;Mobiteli > Samsung mobiteli > Galaxy S20
+18107;Mobiteli > Samsung mobiteli > Galaxy Note
+18108;Mobiteli > Samsung mobiteli > Galaxy Z
+18109;Mobiteli > Samsung mobiteli > Galaxy S7
+18110;Mobiteli > Samsung mobiteli > Galaxy S6
+18111;Mobiteli > Samsung mobiteli > Galaxy A5
+18112;Mobiteli > Samsung mobiteli > Galaxy A3
+18113;Mobiteli > Samsung mobiteli > Ostali Samsung mobiteli
+18200;Mobiteli > Siemens mobiteli
+18301;Mobiteli > Sony Ericsson mobiteli > Sony Ericsson Xperia X10
+18302;Mobiteli > Sony Ericsson mobiteli > Sony Ericsson Xperia arc
+18303;Mobiteli > Sony Ericsson mobiteli > Sony Ericsson Xperia mini
+18304;Mobiteli > Sony Ericsson mobiteli > Sony Ericsson Xperia X8
+18305;Mobiteli > Sony Ericsson mobiteli > Sony Ericsson Xperia neo
+18306;Mobiteli > Sony Ericsson mobiteli > Ostali Sony Ericsson mobiteli
+18401;Mobiteli > Sony mobiteli > Sony Xperia E
+18402;Mobiteli > Sony mobiteli > Sony Xperia E1
+18403;Mobiteli > Sony mobiteli > Sony Xperia E3
+18404;Mobiteli > Sony mobiteli > Sony Xperia E4
+18405;Mobiteli > Sony mobiteli > Sony Xperia E5
+18406;Mobiteli > Sony mobiteli > Sony Xperia J
+18407;Mobiteli > Sony mobiteli > Sony Xperia M
+18408;Mobiteli > Sony mobiteli > Sony Xperia M2
+18409;Mobiteli > Sony mobiteli > Sony Xperia M4 Aqua
+18410;Mobiteli > Sony mobiteli > Sony Xperia M5
+18411;Mobiteli > Sony mobiteli > Sony Xperia P
+18412;Mobiteli > Sony mobiteli > Sony Xperia T
+18413;Mobiteli > Sony mobiteli > Sony Xperia T2
+18414;Mobiteli > Sony mobiteli > Sony Xperia T3
+18415;Mobiteli > Sony mobiteli > Sony Xperia U
+18416;Mobiteli > Sony mobiteli > Sony Xperia XA
+18417;Mobiteli > Sony mobiteli > Sony Xperia X
+18418;Mobiteli > Sony mobiteli > Sony Xperia X Compact
+18419;Mobiteli > Sony mobiteli > Sony Xperia XZ
+18420;Mobiteli > Sony mobiteli > Sony Xperia Z
+18421;Mobiteli > Sony mobiteli > Sony Xperia Z1
+18422;Mobiteli > Sony mobiteli > Sony Xperia Z1 Compact
+18423;Mobiteli > Sony mobiteli > Sony Xperia Z2
+18424;Mobiteli > Sony mobiteli > Sony Xperia Z2 Compact
+18425;Mobiteli > Sony mobiteli > Sony Xperia Z3
+18426;Mobiteli > Sony mobiteli > Sony Xperia Z3 Compact
+18427;Mobiteli > Sony mobiteli > Sony Xperia Z5
+18428;Mobiteli > Sony mobiteli > Sony Xperia Z5 Compact
+18429;Mobiteli > Sony mobiteli > Sony Xperia S
+18430;Mobiteli > Sony mobiteli > Ostali Sony mobiteli
+18500;Mobiteli > ZTE mobiteli
+18600;Mobiteli > Ostali mobiteli
+18701;Mobiteli > Oprema i dijelovi za mobitele > Auto punjači za mobitel
+18702;Mobiteli > Oprema i dijelovi za mobitele > Bluetooth slušalice i oprema
+18703;Mobiteli > Oprema i dijelovi za mobitele > Kućni punjači za mobitel
+18704;Mobiteli > Oprema i dijelovi za mobitele > Oprema za mobitele i dodatni pribor
+18705;Mobiteli > Oprema i dijelovi za mobitele > Torbice i maske za mobitel
+18706;Mobiteli > Oprema i dijelovi za mobitele > Memorijske kartice
+18707;Mobiteli > Oprema i dijelovi za mobitele > Baterije
+18708;Mobiteli > Oprema i dijelovi za mobitele > Slušalice
+18800;Mobiteli > Ostalo vezano uz mobitele
+18901;Audio, video, foto > TV, video i oprema za satelitsku > Plazma i LCD televizori
+18902;Audio, video, foto > TV, video i oprema za satelitsku > LED televizori
+18903;Audio, video, foto > TV, video i oprema za satelitsku > Klasični (CRT) televizori
+18904;Audio, video, foto > TV, video i oprema za satelitsku > Projektori, media playeri i kućna kina
+18905;Audio, video, foto > TV, video i oprema za satelitsku > DVD playeri, videorekorderi i slično
+18906;Audio, video, foto > TV, video i oprema za satelitsku > Satelitska TV oprema
+18907;Audio, video, foto > TV, video i oprema za satelitsku > Ostalo vezano uz TV
+19001;Audio, video, foto > Foto > Digitalni fotoaparati
+19002;Audio, video, foto > Foto > Digitalne video kamere
+19003;Audio, video, foto > Foto > DSLR fotoaparati
+19004;Audio, video, foto > Foto > Analogni aparati
+19005;Audio, video, foto > Foto > Analogne video kamere
+19006;Audio, video, foto > Foto > Objektivi
+19007;Audio, video, foto > Foto > Memorijske kartice i čitaći
+19008;Audio, video, foto > Foto > Baterije i punjači
+19009;Audio, video, foto > Foto > Ostala foto i video oprema
+19101;Audio, video, foto > Navigacija i akustika za vozila > CD, player i kazetofoni za aute
+19102;Audio, video, foto > Navigacija i akustika za vozila > Zvučnici i pojačala za aute
+19103;Audio, video, foto > Navigacija i akustika za vozila > GPS navigacija
+19104;Audio, video, foto > Navigacija i akustika za vozila > Ostala dodatna elektronika za aute
+19200;Audio, video, foto > MP3, MP4, iPod playeri i oprema
+19300;Audio, video, foto > Radiostanice i radio-amaterska oprema
+19401;Audio, video, foto > Audio komponente i oprema > Hi-Fi komponente i pojačala
+19402;Audio, video, foto > Audio komponente i oprema > Zvučnici i zvučne kutije
+19403;Audio, video, foto > Audio komponente i oprema > Linije i radio-kazetofoni
+19404;Audio, video, foto > Audio komponente i oprema > Slušalice
+19405;Audio, video, foto > Audio komponente i oprema > Gramofoni
+19406;Audio, video, foto > Audio komponente i oprema > Diktafoni
+19407;Audio, video, foto > Audio komponente i oprema > Ostala audio oprema
+19500;Audio, video, foto > Ostalo za audio i video
+19600;Ostalo > Grobnice
+19700;Ostalo > Karte i ulaznice
+19800;Ostalo > Ostalo
+19900;Ostalo > Modelarstvo i maketarstvo
+20000;Ostalo > Sakupljačka strast
+20101;Ostalo > Događanja > Bendovi i glazbenici
+20102;Ostalo > Događanja > Događaji, nastupi i noćni život
+20103;Ostalo > Događanja > Galerije i otvorenja izložbi
+20104;Ostalo > Događanja > Podjela troškova vožnje
+20105;Ostalo > Događanja > Tečajevi i radionice
+20106;Ostalo > Događanja > Timovi, turniri i sparing
+20107;Ostalo > Događanja > Udruge, klubovi i grupe
+20201;Dječji svijet > Dječja robica > Odjeća za bebe
+20202;Dječji svijet > Dječja robica > Obuća za bebe
+20203;Dječji svijet > Dječja robica > Odjeća za djecu
+20204;Dječji svijet > Dječja robica > Odjeća za djevojčice
+20205;Dječji svijet > Dječja robica > Odjeća za dječake
+20206;Dječji svijet > Dječja robica > Obuća za djecu
+20207;Dječji svijet > Dječja robica > Obuća za djevojčice
+20208;Dječji svijet > Dječja robica > Obuća za dječake
+20209;Dječji svijet > Dječja robica > Kape, rukavice i šalovi
+20210;Dječji svijet > Dječja robica > Odjeća za trudnice
+20211;Dječji svijet > Dječja robica > Ostalo povezano s dječjom robicom
+20301;Dječji svijet > Igračke i oprema za djecu > Oprema za djecu i bebe
+20302;Dječji svijet > Igračke i oprema za djecu > Dječja kolica
+20303;Dječji svijet > Igračke i oprema za djecu > Auto sjedalice
+20304;Dječji svijet > Igračke i oprema za djecu > Hodalice i kućni vrtići
+20305;Dječji svijet > Igračke i oprema za djecu > Krevetići
+20306;Dječji svijet > Igračke i oprema za djecu > Ostala  oprema za bebe i djecu
+20307;Dječji svijet > Igračke i oprema za djecu > Igračke, slagalice i slično
+20308;Dječji svijet > Igračke i oprema za djecu > Ostalo povezano s djecom i odgojem
+20400;Domaći proizvodi > Cvijeće
+20500;Domaći proizvodi > Gljive, plodovi i sjemenke
+20600;Domaći proizvodi > Kruh i slastice
+20700;Domaći proizvodi > Med i proizvodi od meda
+20800;Domaći proizvodi > Meso i suhomesnati proizvodi
+20900;Domaći proizvodi > Mliječni proizvodi
+21000;Domaći proizvodi > Povrće i voće
+21100;Domaći proizvodi > Prerađevine od voća i povrća
+21200;Domaći proizvodi > Ulje i ocat
+21300;Domaći proizvodi > Domaći proizvodi - razno
