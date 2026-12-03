@@ -5,6 +5,7 @@ name: Index Oglasi XML
 on:
   schedule:
     - cron: "30 4 * * *"   # 04:30 UTC = 05:30 zimi, 06:30 ljeti po hrvatskom vremenu
+    - cron: "30 13 * * *"  # rezerva: GitHub zakazana pokretanja zna preskočiti (02.12.2026. izostalo)
   workflow_dispatch:
   push:
     branches: [main]
